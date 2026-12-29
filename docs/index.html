@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kafelki: 206 widżetów na pulpit Maca</title>
+<meta name="description" content="Darmowe, natywne widżety na pulpit macOS: zegary, pogoda, kursy, Spotify i więcej.">
+<meta property="og:image" content="https://jsenko24.github.io/kafelki/img/hero.png">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0b0920;color:#f4f2ff;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{text-align:center;padding:96px 0 48px;background:radial-gradient(900px 500px at 50% 0,#4c1d95aa,transparent)}
+h1{font-size:clamp(52px,11vw,120px);letter-spacing:-.045em;line-height:1;background:linear-gradient(90deg,#c4b5fd,#f9a8d4,#fdba74);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(30px,5vw,46px);letter-spacing:-.03em;margin:96px 0 24px;text-align:center}
+.lead{font-size:clamp(19px,3vw,26px);opacity:.82;margin:18px auto 32px;max-width:680px}
+.btn{display:inline-block;padding:15px 28px;border-radius:99px;font-weight:650;margin:6px;transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}
+.main{background:linear-gradient(90deg,#7c3aed,#ec4899)}
+.alt{border:1px solid #ffffff44}
+img{width:100%;height:auto;border-radius:22px;display:block;margin:22px 0;box-shadow:0 30px 70px #0008}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:#ffffff0d;border:1px solid #ffffff1a;border-radius:20px;padding:22px;transition:transform .2s,background .2s}
+.card:hover{transform:translateY(-5px);background:#ffffff17}
+.card b{display:block;font-size:19px}
+.card span{opacity:.7;font-size:15px}
+ol{max-width:620px;margin:0 auto;padding-left:22px}
+footer{text-align:center;opacity:.55;font-size:14px;padding:96px 0 40px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Kafelki</h1>
+<p class="lead">206 natywnych widżetów na pulpit Maca. Darmowe, po polsku, bez kont i kluczy.</p>
+<a class="btn main" href="https://github.com/jsenko24/kafelki/releases/latest">Pobierz na Maca</a>
+<a class="btn alt" href="https://github.com/jsenko24/kafelki">Kod na GitHubie</a>
+</div></header>
+<main class="wrap">
+<img src="img/hero.png" alt="Pulpit z widżetami Kafelki">
+<h2>Dla każdego coś</h2>
+<div class="grid">
+<div class="card"><b>🕐 25 zegarów</b><span>Analogowy, binarny, słowny i miasta świata.</span></div>
+<div class="card"><b>🌦️ 26 pogodowych</b><span>Prognoza, powietrze i podpowiedź, co ubrać.</span></div>
+<div class="card"><b>💱 35 kursów</b><span>Waluty i złoto z NBP oraz krypto.</span></div>
+<div class="card"><b>⏳ 23 odliczania</b><span>Długi weekend, święta, wypłata.</span></div>
+<div class="card"><b>✅ 21 liczników</b><span>Woda, kawa, pierogi, nastrój.</span></div>
+<div class="card"><b>⏱️ 15 minutników</b><span>Pomodoro, herbata, jajko, stoper.</span></div>
+<div class="card"><b>🎲 20 zabaw</b><span>Kostka, kto płaci, co zjeść.</span></div>
+<div class="card"><b>💻 i reszta</b><span>Mac, data, postęp, skróty i Spotify.</span></div>
+</div>
+<h2>Zegary i czas</h2><img src="img/zegary.png" alt="Widżety zegarów" loading="lazy">
+<h2>Pogoda</h2><img src="img/pogoda.png" alt="Widżety pogody" loading="lazy">
+<h2>Kursy</h2><img src="img/pieniadze.png" alt="Widżety kursów" loading="lazy">
+<h2>Zabawa i nawyki</h2><img src="img/zabawa.png" alt="Widżety liczników i zabawy" loading="lazy">
+<h2>Instalacja w 3 krokach</h2>
+<ol>
+<li>Pobierz <b>Kafelki.zip</b> i przenieś aplikację do Programów.</li>
+<li>Otwórz ją. Przy blokadzie: Ustawienia → Prywatność i ochrona → <b>Otwórz mimo to</b> (aplikacja nie jest notaryzowana przez Apple).</li>
+<li>Prawy klik na pulpicie → <b>Edytuj widżety</b> → <b>Kafelki</b>.</li>
+</ol>
+</main>
+<footer>Obrazki to rendery na przykładowych danych. Pogoda: Open-Meteo (CC BY 4.0). Projekt niezwiązany z Apple ani Spotify. Licencja MIT.</footer>
+</body>
+</html>
