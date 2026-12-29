@@ -1,0 +1,6 @@
+#!/bin/sh
+# Po instalacji uruchamia Kafelki u zalogowanej osoby, żeby macOS od razu zobaczył widżety.
+user=$(stat -f %Su /dev/console)
+[ "$user" = root ] && exit 0
+launchctl asuser "$(id -u "$user")" sudo -u "$user" open /Applications/Kafelki.app || true
+exit 0

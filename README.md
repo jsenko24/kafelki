@@ -1,6 +1,8 @@
 <div align="center">
 
-# 🟪 Kafelki
+<img src="docs/img/logo.png" alt="Logo Kafelki" width="160">
+
+# Kafelki
 
 ### 206 natywnych widżetów na pulpit Maca
 
@@ -13,7 +15,7 @@ Prawdziwe widżety Apple: **Edytuj widżety → Kafelki → przeciągnij na pulp
 ![Swift](https://img.shields.io/badge/SwiftUI-WidgetKit-orange?logo=swift)
 [![MIT](https://img.shields.io/badge/licencja-MIT-green)](LICENSE)
 
-**[⬇️ Pobierz](https://github.com/jsenko24/kafelki/releases/latest)** · **[🌐 Strona](https://jsenko24.github.io/kafelki/)**
+**[⬇️ Pobierz instalator](https://github.com/jsenko24/kafelki/releases/latest/download/Kafelki.pkg)** · **[🌐 Strona](https://jsenko24.github.io/kafelki/)**
 
 <img src="docs/img/hero.png" alt="Widżety Kafelki" width="100%">
 
@@ -54,8 +56,8 @@ Prawdziwe widżety Apple: **Edytuj widżety → Kafelki → przeciągnij na pulp
 
 ## 📦 Instalacja
 
-1. Pobierz `Kafelki.zip` z [Releases](https://github.com/jsenko24/kafelki/releases/latest), rozpakuj i przenieś `Kafelki.app` do **Programów**.
-2. Otwórz aplikację. Nie jest notaryzowana przez Apple, więc macOS ją zablokuje: wejdź w **Ustawienia systemowe → Prywatność i ochrona → Otwórz mimo to**.
+1. Pobierz [`Kafelki.pkg`](https://github.com/jsenko24/kafelki/releases/latest/download/Kafelki.pkg) i otwórz go.
+2. Instalator nie jest podpisany przez Apple, więc macOS go zablokuje: wejdź w **Ustawienia systemowe → Prywatność i ochrona → Otwórz mimo to**. Potem klikaj **Dalej**, a aplikacja sama się zainstaluje i uruchomi.
 3. Kliknij prawym na pulpicie → **Edytuj widżety** → wyszukaj **Kafelki**.
 4. W ikonce w pasku menu wybierz miasto i włącz **Uruchamiaj przy logowaniu**.
 
@@ -68,6 +70,8 @@ cd kafelki
 ```
 
 Sprawdzane na macOS 27. Starsze wersje (od 14) powinny działać, ale nie były testowane.
+
+Wolisz bez instalatora? W [Releases](https://github.com/jsenko24/kafelki/releases/latest) jest też `Kafelki.zip`: rozpakuj i przenieś aplikację do **Programów**. Paczki budujesz sam przez `tools/release.sh`.
 
 ## 🔒 Prywatność
 
